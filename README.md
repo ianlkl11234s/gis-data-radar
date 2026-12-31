@@ -25,6 +25,13 @@ As of 2026-10-29 there are 86 entries and 30 daily reports.
 - [`resources/catalog.json`](resources/catalog.json): the full catalog for programs, described by [a JSON schema](schemas/resource.schema.json).
 - [Maintenance notes](docs/maintaining.md): how entries are written and updated.
 
+## How it works
+
+- **Every entry needs proof:** the [schema](schemas/resource.schema.json) requires at least one evidence link, with a note on what that link supports.
+- **Unknown stays unknown:** first publication, source update, discovery and last check are four separate dates. If the source gives no publication date, it stays `null`. In the [catalog](resources/catalog.json), 63 of 86 entries have none.
+- **"Integrated" must say where someone looked:** each status comes with the scope that was checked, such as which files and which version, so it is not read as "tested and running".
+- **Each type has its own required fields:** datasets and platforms need access and license fields. Methods and tools need use cases, limits and source links.
+
 ## Before you use it
 
 - **This is a list for evaluation, not a data store.** It holds no third-party data and grants no license for it. Read each source's terms.
