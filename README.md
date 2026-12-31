@@ -1,103 +1,41 @@
 # GIS Data Radar
 
-公開 GIS 資料與研究資源雷達：保留可查證的來源、適用範圍與接入限制，方便日後搜尋與評估。
+**A catalog of public GIS data and research resources, with the source and limits of each one.**
 
-## 最新日報
+GIS means geographic information: data that can go on a map. If you want to know whether a kind of data exists, whether you can use it and what the catch is, start here. It lists datasets, data platforms, analysis methods, showcase sites and tools, mainly about Taiwan, Japan and the whole world. The entries and reports are in Chinese.
 
-- [2026-10-29：災害記憶與高程版本](reports/2026-10-29.md)：新增1筆、更新DEM1A，目錄共86筆；日本傳承碑追加與地形資料修正
+**English** · [繁體中文](README.zh-TW.md) · [Browse the index](resources/index.md) · [Report a problem](https://github.com/ianlkl11234s/gis-data-radar/issues)
 
-- [2026-10-28：維護窗口與部分恢復](reports/2026-10-28.md)：新增1筆、更新GSJ，目錄共85筆；環境部今日維護與內容可用性判讀
+<!-- Automation: the daily report list lives in README.zh-TW.md under "## 最新日報". Add new entries there, not here. -->
 
-- [2026-10-27：來源生命週期與圖幅更新](reports/2026-10-27.md)：新增2筆，目錄共84筆；桃園下架公告交叉判讀與GSI發布／測量日期
+## What's inside
 
-- [2026-10-26：城市統計上圖與查詢語意](reports/2026-10-26.md)：新增2筆，目錄共82筆；日本城市物價更新與台灣PRTR展示，保留比較尺度與資料性質
+As of 2026-10-29 there are 86 entries and 30 daily reports.
 
-- [2026-10-25：ENSO海域、基準與多變數對照](reports/2026-10-25.md)：新增2筆，目錄共80筆；NASA近期案例與JMA指數，對照既有日別海溫
+| Type | Entries |
+|---|---|
+| Datasets | 33 |
+| Data platforms | 24 |
+| Analysis methods | 19 |
+| Models and tools | 6 |
+| Showcase sites | 4 |
 
-- [2026-10-24：向量月版與SAR處理版本](reports/2026-10-24.md)：新增2筆、更新Overture，目錄共78筆；GERS變更稽核與Sentinel-1品質註記
+- [Latest daily reports](README.zh-TW.md#最新日報): what was added and why it matters.
+- [Index](resources/index.md): browse by type, region and topic.
+- [`resources/catalog.json`](resources/catalog.json): the full catalog for programs, described by [a JSON schema](schemas/resource.schema.json).
+- [Maintenance notes](docs/maintaining.md): how entries are written and updated.
 
-- [2026-10-23：地震震動、不確定度與長期機率](reports/2026-10-23.md)：新增2筆，目錄共76筆；既有回放品質與日本來源權利限制
+## Before you use it
 
-- [2026-10-22：聯邦目錄與資料到貨時間](reports/2026-10-22.md)：新增2筆，目錄共74筆；NASA維護預告、DestinE更新與修訂同步
+- **This is a list for evaluation, not a data store.** It holds no third-party data and grants no license for it. Read each source's terms.
+- **Public to view does not mean free to share.** Unclear licenses are marked as unconfirmed.
+- **Information has a date.** Each entry records when it was last checked. Sources may change after that.
+- **Most entries are only candidates.** 80 are marked `candidate`. The other 6 are marked `integrated`, which means part of them appears in source code, not that it was tested running.
 
-- [2026-10-21：颱風歷史影像與版本驗證](reports/2026-10-21.md)：新增3筆，目錄共72筆；Digital Typhoon V3新發布與既有預報回顧品質
+## License
 
-- [2026-10-20：海底地形與來源品質](reports/2026-10-20.md)：新增2筆，目錄共69筆；既有GEBCO 2025對照2026版本與TID覆蓋
+This repository doesn't have a license yet. You can read the contents, but please [ask first](https://github.com/ianlkl11234s/gis-data-radar/issues) if you want to reuse them.
 
-- [2026-10-19：雲垂直結構與預報品質](reports/2026-10-19.md)：新增2筆，目錄共67筆；EarthCARE 10/13新產品與已用CAMS的時間／單位品質
+---
 
-- [2026-10-18：土壤乾濕、尺度與版本品質](reports/2026-10-18.md)：新增2筆，目錄共65筆；SMAP重處理警示與AMSR乾濕距平展示
-
-- [2026-10-17：道路暴露與路網中斷品質](reports/2026-10-17.md)：新增3筆，目錄共63筆；日本事件範圍、N06授權差異與既有分析品質卡
-
-- [2026-10-16：衛星降雨的時間窗與版本](reports/2026-10-16.md)：新增3筆，目錄共60筆；NASA 10/12案例、GSMaP版本與缺測累積方法
-
-- [2026-10-15：物種觀測、來源去重與定位品質](reports/2026-10-15.md)：新增3筆，目錄共57筆；TaiBIF／GBIF小樣本與CoordinateCleaner審核流程
-
-- [2026-10-14：歷年水面與觀測分母](reports/2026-10-14.md)：新增2筆，目錄共54筆；JRC v1.5修正與限制、WOfS方法及台日小試
-
-- [2026-10-13：熱島圖之後的觀測時刻與品質](reports/2026-10-13.md)：新增3筆，目錄共52筆；ECOSTRESS、AppEEARS與VITALS，區分已做熱島與新分析維度
-
-- [2026-10-12：GNSS觀測、座標品質與維護跳點](reports/2026-10-12.md)：新增3筆，目錄共49筆；台灣42站／38站實檔核對與日本FTP截止
-
-- [2026-10-11：沿岸潛勢、海洋服務與岸線觀測](reports/2026-10-11.md)：新增3筆、修正崩塌已整合狀態，目錄共46筆；海しるv3、申請型海嘯圖與CoastSeg
-
-- [2026-10-10：衛星來源接續與夜光品質](reports/2026-10-10.md)：新增3筆、追蹤FIRMS，目錄共43筆；ALOS遷移、S-NPP期限修訂與夜間異常研究
-
-- [2026-10-09：流域屬性與上下游連通性](reports/2026-10-09.md)：新增 4 筆，目錄共 40 筆；水利署 JSON 實查含重複代碼與單位陷阱
-
-- [2026-10-08：班表版本與公共運輸可達性](reports/2026-10-08.md)：新增 3 筆，目錄共 36 筆；含日本近期改點與 GTFS 實檔抽樣
-
-- [2026-10-07：珊瑚熱壓力與海洋熱浪](reports/2026-10-07.md)：新增 2 筆，目錄共 33 筆；含 NOAA 9/30 新產品與方法區辨
-
-- [2026-10-06：影像覆蓋盤點、有效像元與日本 1m DEM](reports/2026-10-06.md)：新增 3 筆，目錄共 31 筆；含 OAM STAC／PMTiles 小樣本查核
-
-- [2026-10-05：POI 月度變化與 H3 邊界核算](reports/2026-10-05.md)：新增 2 筆、更新村里人口接入判讀，目錄共 28 筆；含費用／權利與低計數限制
-
-- [2026-10-04：海事來源品質、日本地質圖與 metadata 盤點](reports/2026-10-04.md)：新增 3 筆，目錄共 26 筆；對照既有 GFW 與正式發布分支
-
-- [2026-10-03：洪水多情境、河川向量與人口暴露統計](reports/2026-10-03.md)：新增 3 筆、更新 PLATEAU 接入判讀，目錄共 23 筆；區分已做圖層與分析增量
-
-- [2026-10-02：跨期共用色階、PLATEAU 與 Mapbox 道路細節](reports/2026-10-02.md)：新增 3 筆、更新 1 筆查核，目錄共 20 筆；對照台灣既有環境圖層
-
-- [2026-10-01：村里單齡人口、北捷 OD 與 MISR 更新](reports/2026-10-01.md)：本期新增 4 筆，目錄共 17 筆；含實檔驗證與取得限制
-
-## 歷次試跑
-
-- [2026-09-30 第二輪：資料、分析方法、展示案例與模型工具](reports/2026-09-30.md#trial-four-categories)：四類各新增 2 項，目錄共 13 項；附用途、限制、授權及建議小試流程
-
-## 目錄
-
-- `reports/YYYY-MM-DD.md`：每日精選與判讀
-- `resources/catalog.json`：持續維護的機器可讀目錄，以穩定 `id` 去重
-- `resources/index.md`：按地區、類型與主題瀏覽
-- `schemas/resource.schema.json`：單筆資源格式
-
-## 分類
-
-資源主類型為 `dataset`（資料集）、`data_platform`（資料來源平台）、`analysis_method`（分析方法）、`showcase`（展示網站）、`model_tool`（模型或工具）。`secondary_types` 補充跨類型用途，避免將所有網站都當成可直接下載的資料集。
-
-`regions` 使用 `Taiwan`、`Japan`、其他明確國家名稱、`global` 或 `not_region_specific`；`topics` 可包含 transport、ocean、hazards、weather、urban、environment 等。全球資源可能涵蓋台灣，不等於台灣資料源；實際覆盖範圍以 `scope` 為準。
-
-## 日期與證據
-
-- `published_at`：來源明確標示的首次發布日
-- `source_updated_at`：來源明確標示的資料或頁面更新日
-- `discovered_at`：本目錄首次收錄日
-- `last_verified_at`：本目錄最近查證日
-
-未知日期使用 `null`，不以收錄或查證日期代替發布日。公開可瀏覽不代表可自由重新散布；每筆授權分別記錄，未知者保留待確認。API 文件存在不等於本目錄已完成 API 下載或應用接入。
-
-## 每日追加與重跑
-
-1. 先讀取當日報告與 `catalog.json`，比較來源的穩定網址及 `id`
-2. 同一來源更新既有記錄，保留首次 `discovered_at`；不因日期改變建立重複資源
-3. 新資源使用小寫 ASCII kebab-case `id`；只加入公開資料和可查證的摘要
-4. 更新驗證日、來源證據及接入狀態；日期或授權不明時保留 `null` 或說明
-5. 報告引用資源 `id`；以同一路徑更新當日報告，不另增日期後綴副本
-6. 同步更新瀏覽索引。內容無實質改動則不建立空提交
-7. 提交前檢查 JSON 格式、唯一 ID、日期、必要欄位與報告連結；提交後讀回遠端檔案
-
-## 使用界線
-
-這是資源發現與評估目錄，不存放第三方原始資料集，也不替第三方資料賦予統一授權。請依各來源原始條款使用及引用。候選接入狀態僅反映指定檔案與查證範圍，不能推論資源在所有分支、服務或既有工作中完全不存在。
+A personal project by Migu. Say hello on [Threads](https://www.threads.com/@ianlkl1314).
